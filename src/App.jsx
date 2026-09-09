@@ -51,7 +51,7 @@ const projectsData = [
       { label: '爆款产出', sub: '高消耗素材' },
       { label: '数据驱动', sub: 'ROI 提升' }
     ],
-    imageUrl: '/inspo-2.gif', 
+    imageUrl: '/ad-main.gif', 
     detailColor: 'bg-indigo-600',
     showcaseType: 'ad-portfolio',
     campaigns: [
@@ -79,7 +79,7 @@ const projectsData = [
             region: 'PHL',
             spending: '945.04USD',
             strategy: '本图素材面向 Lazada 东南亚 8.8 大促，采用“极致折扣 + 爆品展台”策略。视觉上以“8.8 DOUBLE DAY”与夸张的“UP TO 70% OFF”大字报锁定视线，结合包邮图标降低门槛；右侧利用爱心展台陈列热门3C标品建立品质信任；配合“SHOP NOW”黑底强对比按钮，意在移动端信息流中快速抓眼，实现最大化点击引流（高CTR）。',
-            prompt: '待补充 AI 提示词',
+            prompt: '【视觉风格】国际品牌发布会级3D商业广告风格，Lazada菲律宾市场信息流Banner，高级CG渲染，黑金配色结合Lazada品牌橙色光效，整体视觉参考国际消费电子品牌新品发布KV。画面具有高级商业摄影质感、空间感和品牌感，灯光精致，层次丰富，符合2026年东南亚DSP信息流广告爆款趋势。整体信息极简，仅保留品牌Logo、优惠信息、产品主体、CTA四大核心视觉元素，第一眼即可聚焦产品与优惠力度。\n\n【创意主体】画面中央设置一座现代感圆形展示台，采用黑色钢琴烤漆材质搭配金属拉丝边缘，台面中心散发柔和橙金色光芒，营造品牌发布会展示氛围。\n\n用户后续上传的产品图片作为唯一产品主体置于展示台中央，必须100%保持原始产品外观、颜色、比例、材质、品牌Logo及所有设计细节，不得修改、不新增、不删除任何产品元素，不得改变产品摆放结构。\n\n产品后方建立具有空间纵深感的大型白色发光几何框架（参考官方KV中的几何轮廓），采用现代极简线框设计，略带透视关系，增强产品高级感与视觉聚焦。\n\n产品周围仅点缀极少量视觉元素：\n少量金属立体百分号（%）\n少量立体8.8数字元素\n少量金色漂浮粒子\n少量橙色发光碎片\n极细微金属光片\n所有装饰均围绕产品形成视觉聚焦，不遮挡产品主体，不过度堆砌，保持高级、克制、有层次。\n\n左上角放置：\nLazada Logo\nLogo必须与参考图完全一致，包括颜色、比例、字体、间距、图形细节及整体布局，不允许AI重新设计、重绘、简化、变形或替换。\n\n【场景描述】整体采用深黑渐变背景。\n画面顶部一束暖橙色聚光灯照射至展示台中央，营造国际品牌新品发布会氛围。\n展示台底部释放柔和橙金色能量光环，形成环绕产品的发光圆环，并伴随细腻流光向四周扩散。\n背景加入：\n金色细微粒子\n柔和橙色光晕\n微弱景深光斑\n极简空间光影\n轻微金属反射\n整体背景保持大量留白，不出现复杂纹理，使产品与优惠数字更加突出。\n\n禁止出现：\n手机\n手机屏幕\nAPP UI界面\n电商页面\n人物\n建筑\n礼盒\n卡通元素\n复杂插画\n大量漂浮装饰\n过多文字\n任何与产品无关的视觉元素\n整体氛围更像国际品牌新品发布会，而非传统促销海报。\n\n【营销文案】Create a premium official Lazada Philippines campaign banner for the 8.8 DOUBLE DAY promotion. The overall visual style should closely resemble official Lazada Brand Spotlight campaign key visuals, featuring a clean, premium commercial advertising aesthetic with a strong retail branding feel. The banner should feel modern, energetic, trustworthy and premium while maintaining excellent readability across multiple banner sizes for high-converting 2026 Southeast Asian feed ads.',
             tool: 'AI Tool',
             metrics: '待补充'
           },
@@ -99,7 +99,7 @@ const projectsData = [
             region: 'PHL',
             spending: '773.80USD',
             strategy: '本图素材面向 Lazada 东南亚发薪日大促，采用“大牌矩阵 + 极致折扣”的引流策略。视觉上右侧以香槟金“UP TO 70% OFF”大字报锁定视线，结合金币与礼盒强化发薪日消费氛围；左侧展台汇集 iPhone、贝德玛、亚瑟士等国际爆品打造大牌质感；配合“SHOP NOW”霓虹高亮按钮，意在信息流中秒抓眼球，实现最大化点击引流（高CTR）。',
-            prompt: '待补充 AI 提示词',
+            prompt: '【视觉风格】\nPremium 3D commercial advertising, futuristic architectural key visual, high-end Southeast Asian e-commerce campaign design, bold yet minimal composition, premium CGI rendering, glossy acrylic + matte materials, vibrant Lazada brand colors, cinematic lighting, sophisticated reflections, dynamic perspective, clean layout with strong visual hierarchy, modern 2026 DSP information flow advertising style, premium commercial quality.\n\n【创意主体】\n整个画面的主角不是商品，而是一座由 Lazada Logo 演化而成的未来建筑（Logo Landmark）。Logo采用经典Lazada心形立方体Logo造型，将其设计成一座超大型未来商业建筑，整体采用品牌橙紫渐变半透明玻璃、发光亚克力与金属材质，建筑边缘带柔和霓虹灯光，内部微微发光，极具未来科技感。Logo建筑占据画面约50%视觉面积，是整个画面的视觉核心。\n\n建筑前方搭建一个精致的平台。平台上仅摆放 2~3件菲律宾市场热门商品：小家电、数码产品、时尚鞋包或生活用品。商品以悬浮方式围绕Logo建筑排列，大小错落，保持留白，不堆积。商品边缘带轻微高光与柔和阴影，体现高级商业质感。\n\n画面中央偏左放置超大的 70% OFF，数字采用3D立体设计，与Logo建筑形成呼应。CTA按钮放置于画面底部中央，尺寸明显放大，形成第二视觉焦点。\n\n【场景描述】\n背景整体保持极简。采用Lazada品牌经典红橙渐变背景。远处加入：极淡未来城市轮廓、少量几何线框、柔和光束、少量漂浮粒子、少量体积光、极弱速度线。建筑底部采用镜面地台或高级亚克力平台，产生自然倒影，提高高级感。整个背景控制干净，不出现复杂纹理，不出现大量促销元素。整体让Logo建筑成为真正的视觉地标。\n\n【营销文案】\n画面仅保留以下内容：PAYDAY SALE、UP TO 70% OFF。CTA按钮：SHOP NOW。除CTA外，不增加任何其它营销文案。\n\n【字体设计】\nPAYDAY SALE：采用现代无衬线Bold字体，白色，字距略拉宽，保持高级品牌感。\n70% OFF：整个画面最大文字。采用立体3D数字，金黄色渐变，带高光反射，轻微玻璃质感，外侧加入深红描边，底部加入柔和阴影。\nSHOP NOW：采用超大圆角按钮，Lazada品牌橙紫渐变，具有玻璃质感，轻微发光，按钮高度明显大于普通电商按钮，具有极强点击欲望。\n\n【画面控制要求】\n1. Logo建筑必须成为核心视觉，占据约50%面积，需保持官方Logo造型特征。\n2. 商品控制在2~3件，不堆叠、不遮挡Logo主体。\n3. 70% OFF 为第一视觉焦点，Logo建筑为第二视觉焦点，CTA按钮为第三视觉焦点。\n4. 保持大面积留白，符合2026年DSP信息流广告趋势。',
             tool: 'AI Tool',
             metrics: '待补充'
           },
@@ -109,7 +109,7 @@ const projectsData = [
             region: 'PHL',
             spending: '444.32USD',
             strategy: '本图素材面向 Lazada 东南亚发薪日大促，采用“IP 礼盒爆发 + 极致1折”的引流策略。视觉上左侧以“UP TO 90% OFF”大字报锁定焦点；右侧以吉祥物 Lazzie 跃出礼盒带动凡士林、iPhone 等跨品类爆品喷发，营造强烈的大促惊喜感；配合“SHOP NOW”强对比按钮，意在信息流中秒抓眼球，实现最大化点击引流（高CTR）。',
-            prompt: '待补充 AI 提示词',
+            prompt: '【视觉风格】画面上的文字全部用英文\n2026 Lazada Thailand Payday Sale 信息流广告 Banner，国际电商平台官方商业 KV 风格，Premium 3D CGI。整体采用 Lazada 品牌标志性的 Pink × Magenta × Red × Orange Glow 配色体系，结合大面积霓虹光效、体积光与空间透视。强调 Gift Explosion（礼盒爆发）概念，保持视觉聚焦。\n\n【创意主体】整体采用左右布局。左侧约40%展示文案，右侧约60%展示礼盒爆发主体。文案阅读路径：PAYDAY SALE → 90% → 礼盒 → 小狮子 → 产品 → CTA。\n\n右侧主体：\n1. Lazada Heart Logo：作为背景空间结构，采用霓虹灯管（Neon Tube）效果，边框粉橙紫渐变发光，内部镂空通透。\n2. 礼盒：位于右下偏中，品牌粉色，盒盖弹起，内部爆发强烈白色光束。\n3. 小狮子 IP：位于礼盒中央，身体跃出，保持官方形象100%一致，动作自然前倾。\n4. 产品：围绕小狮子自然分布，朝镜头轻微飞出，严格参考原图外观，每件仅出现一次。\n\n【场景描述】多层渐变背景（Pink/Magenta/Orange/Purple），包含放射光束、速度线、体积光与空气粒子，形成丰富的空间层次。背景服务于主体，保持留白以突出优惠信息。\n\n【营销文案】\nPAYDAY SALE (Bright Yellow & White)\nUP TO 90% OFF (3D White Digital)\n- ฿3,000\nCTA: SHOP NOW (Piano Black, Rounded, High Contrast)\n\n【画面控制要求】Lazada Logo 与小狮子 IP 必须严格遵循官方规范，禁止 AI 重新设计。产品外观必须 100% 还原。禁止出现手机屏幕、APP UI 等元素。整体风格定位为 2026 年高 CTR 趋势的官方 Key Visual。',
             tool: 'AI Tool',
             metrics: '待补充'
           }
@@ -187,7 +187,7 @@ const projectsData = [
             region: 'HKG',
             spending: '684.05USD',
             strategy: '待补充策略思考',
-            prompt: '待补充 AI 提示词',
+            prompt: "总体描述 整个故事围绕一位香港年轻上班族展开。 端午节前一天。 办公室里依然忙碌。 同事们埋头赶报表、回复邮件、开线上会议。 电话铃声、键盘敲击声此起彼伏。 每个人都被工作填满。 （注意：所有电脑屏幕均采用虚化、背面视角、浅景深处理，不出现任何可辨识文字、表格、邮件内容、聊天窗口、系统界面或具体屏幕画面，避免乱码与穿帮问题。） 主角看着窗外的蓝天与远方飞过的飞机。 又低头看看堆满待办事项的桌面。 他轻轻合上电脑。 背起包。 直接离开办公室。 随着办公室门关上的瞬间，画面无缝切换至机场。 随后开启一场说走就走的端午短途旅行。 全片除最后活动页外不出现任何文字、手机屏幕、App界面、电脑界面或电子设备显示内容。 整体风格电影级商业广告质感。 Trip.com品牌蓝色作为核心视觉线索。 节奏从压抑忙碌逐渐转向轻松自由。 体现“随时出发”的品牌精神。 镜头1 画面内容 香港现代办公楼。 端午节前夕。 办公室灯光明亮。 同事们仍在紧张工作。 有人快速敲击键盘。 有人戴着耳机参加线上会议。 有人抱着文件匆忙穿过办公区。 电话铃声不断响起。 桌面堆满文件、便签纸与咖啡杯。 办公室充满节日前最后冲刺的忙碌感。 所有电脑屏幕均采用虚化处理、侧面视角或背面视角，仅表现工作氛围，不显示任何具体内容、文字或界面。 主角坐在工位前。 看向窗外。 远处蓝天中一架飞机缓缓划过。 阳光照进办公室。 他停顿片刻。 露出轻松微笑。 随后果断合上电脑。 拿起背包。 站起身离开工位。 一路穿过办公室。 推开大门。 镜头跟随前进。 门关闭瞬间进入转场。 电影级摄影。 真实香港办公室环境。 自然阳光。 高端商业广告质感。 Trip.com蓝色元素隐藏于环境细节之中。 旁白 端午假期， 唔好再困喺工作入面。 镜头2 画面内容 办公室门关闭。 下一秒无缝切换成机场登机口开启。 主角已经拖着行李向前走。 镜头流畅跟拍。 飞机缓缓滑行。 随后腾空而起。 镜头跟随飞机穿越云层。 阳光洒落机翼。 一道Trip.com品牌蓝色能量轨迹划过天空。 轨迹充满速度感与未来感。 轨迹不断延伸。 连接多个中国热门旅行目的地轮廓。 全程不出现地图、地名、文字或任何界面元素。 画面大气震撼。 充满出发的兴奋感。 电影级航拍镜头。 高空云海。 旅行广告大片风格。 旁白 出發， 其實只差一次決定。 镜头3 画面内容 高节奏旅行蒙太奇。 上海外滩。 主角举起相机拍照。 黄浦江畔阳光闪耀。 快速切换。 成都。 热气腾腾的火锅翻滚。 朋友们开心夹菜碰杯。 快速切换。 重庆洪崖洞。 夜晚灯火辉煌。 主角穿梭于街道之间。 快速切换。 杭州西湖。 骑行穿过湖边绿道。 微风吹动衣角。 镜头持续高速切换。 笑容。 阳光。 街头。 美食。 风景。 城市活力不断叠加。 营造三天玩遍多个城市的爽感。 高端旅行宣传片风格。 色彩明亮通透。 充满假期自由感。 旁白 端午三日， 夠你玩幾個城市。 镜头4 画面内容 酒店大堂。 主角轻松办理入住。 前台服务人员微笑接待。 不出现任何登记表文字或屏幕内容。 打开房门。 宽阔落地窗映入眼帘。 壮观城市天际线展开。 快速切换。 朋友们举杯庆祝。 夜晚街头散步。 海边吹风。 城市灯光流动。 高空酒吧观景。 特色餐厅用餐。 旅行体验不断升级。 整个段落充满轻松与享受感。 高端酒店广告质感。 生活方式大片风格。 旁白 訂機票。 或者連酒店一齊訂。 旅程更盡興。 镜头5（活动页收尾） 画面内容 Trip.com品牌蓝色活动页。 此处作为全片唯一允许出现文字的镜头。 深蓝至亮蓝渐变背景。 高质感立体活动卡片位于画面中央。 卡片采用玻璃拟态与3D浮雕设计。 任务一 订深圳出发机票 回赠 HK$78 任务二 订深圳出发机票及酒店 回赠 HK$117 背景环绕飞机、高铁、酒店、旅行箱、城市地标等旅行元素。 Trip.com蓝色能量轨迹连接所有元素。 画面充满节日活动氛围与旅行期待感。 页面底部出现巨大CTA按钮。 CTA： 立即參加 Trip.com Logo保持官方标准样式。 整体视觉高级、干净、有冲击力。 品牌感强烈。 旁白 端午出發。 獎賞一齊帶走。 Trip.com。 限制：出场人物为女性",
             tool: 'AI Tool',
             metrics: '待补充'
           },
@@ -207,7 +207,7 @@ const projectsData = [
             region: 'HKG',
             spending: '457.64USD',
             strategy: '待补充策略思考',
-            prompt: '待补充 AI 提示词',
+            prompt: "全域參數與負向提示詞（Global Setup & Negative Prompts） 通用風格與畫質後綴（Prompt Suffix）： Cinematic 9:16 vertical video, ultra-realistic 4K, 60fps, dynamic motion, professional travel commercial color grading, sharp focus, natural lighting. 強制負向提示詞（Negative Prompt，所有鏡頭必填）： text, letters, words, subtitles, watermark, typography, UI icons, numbers, characters, logos, distorted, blurry, low resolution, artifacts, glitch, static frame. 15秒分鏡提示詞庫（Shot-by-Shot Prompts） Shot 1：片頭鉤子（0.0 - 1.5s）｜空白評論框 + 進入隧道轉場 Fast forward push-in shot inside a modern high-speed bullet train cabin looking out the window at sunny landscapes. Floating in the top center of the screen is a minimalist, completely blank pure white rounded-corner comment bubble with a subtle soft shadow, completely empty interior with no text. The train plunges rapidly into a dark mountain tunnel, making the entire screen completely black for a seamless transition. Speed ramp, dynamic motion, no text. Shot 2：廣東・小梅沙海洋世界（1.5 - 3.0s）｜巨魚貼鏡遮擋 From pitch black, reveal a low-angle wide shot inside a futuristic deep-blue aquarium with a massive glowing cylindrical water tank filled with gliding sharks. In the foreground, a huge dark manta ray swims directly past the camera lens from left to right, completely blocking and wiping the entire frame. Cinematic ocean blues, volumetric lighting, seamless occlusion transition, no text. Shot 3：海南・三亞亞特蘭蒂斯（3.0 - 4.5s）｜水滑道俯衝炸水花 First-person POV speed ramp rushing down a steep tropical resort water slide under bright sunny skies. The camera plunges into the splash pool at high velocity, creating a massive explosion of white water and splash droplets that completely covers the entire camera lens. Crisp action-cam aesthetic, hyper-realistic water physics, no text. Shot 4：廣西・陽朔如意峰（4.5 - 6.0s）｜喀斯特峰林索道 + 岩壁橫切 Water droplets clear instantly into a sweeping drone shot above dramatic Yangshuo karst mountain peaks and a modern cable car surrounded by morning mist and golden sunrise light. Fast lateral whip-pan to the right behind a giant dark mountain rock cliff that sweeps across and completely covers the foreground. Cinematic travel cinematography, no text. Shot 5：四川・峨眉山金頂（6.0 - 7.5s）｜金頂朝陽 + 俯衝扎入白雲 Rock wipes away to reveal the majestic Golden Summit temple glowing in morning sunlight above a vast sea of rolling white clouds. Camera accelerates and dives straight down into the thick fluffy cloud bank until the entire screen is engulfed in pure white mist. Epic scale, golden hour lighting, seamless white-out transition, no text. Shot 6：寧夏・中衛沙坡頭（7.5 - 9.0s）｜沙漠黃河綠洲 + 沙丘橫掃 White mist fades into a high-angle drone shot of golden desert sand dunes meeting a winding blue river and green oasis. Dynamic tracking motion as a tall golden sand dune ridge sweeps rapidly across the immediate foreground, wiping the entire lens from right to left. Warm desert sunlight, detailed sand ripples, no text. Shot 7：江蘇・南京牛首山（9.0 - 10.5s）｜落日水景倒影 + 建築石柱橫移 Symmetrical slider shot across a tranquil reflective pool toward a grand modern cultural pagoda at sunset, vibrant orange and purple sky mirrored on the water. Camera tracks smoothly right as a massive dark architectural stone pillar slides across the foreground, completely obscuring the screen. Sophisticated zen architecture, 4k, no text. Shot 8：山東・泰山風景區（10.5 - 12.0s）｜五嶽之尊 + 強光泛白過渡 Pillar slides away to a breathtaking drone view over rugged stone mountain peaks above an endless sea of sunset clouds. Camera accelerates toward the horizon where the blazing golden sun casts an intense lens flare that overexposes and fills the entire frame with glowing white and gold light. Grand majestic scale, no text. Shot 9：浙江・杭州宋城（12.0 - 15.0s）｜古風繁華夜景收尾 Lens flare dissolves into a vibrant ancient Chinese water town at night. Traditional wooden architecture glowing with red lanterns, illuminated arch bridge, and traditional boats floating on reflective water. Smooth cinematic forward tracking shot through the glowing atmosphere, high contrast, rich festive colors, epic visual climax, no text.",
             tool: 'AI Tool',
             metrics: '待补充'
           },
@@ -1689,8 +1689,76 @@ const WorkPage = () => {
           {projectsData.map((project, index) => (
             <ScrollReveal key={project.id}>
               <div className="border-t border-black/10 grid grid-cols-1 lg:grid-cols-12 overflow-hidden group lg:h-[550px]">
-                {/* Left Content - White Background */}
-                <div className="lg:col-span-4 flex flex-col justify-between p-6 md:p-12 bg-white">
+                {/* 移动端：图片在上；大屏端：图片在右 (lg:col-span-8) */}
+                <div 
+                  className="order-1 lg:order-2 lg:col-span-8 relative cursor-none group overflow-hidden lg:border-l border-black/10 h-[400px] lg:h-full"
+                  onMouseEnter={() => setHoveredIndex(index)}
+                  onMouseLeave={() => setHoveredIndex(null)}
+                  onMouseMove={handleMouseMove}
+                  onClick={() => {
+                    if (project.externalLink) {
+                      window.open(project.externalLink, '_blank');
+                    } else {
+                      navigate(`/work/${project.id}`);
+                    }
+                  }}
+                >
+                  <div className="w-full h-full overflow-hidden bg-gray-200">
+                    {project.isPlaceholder ? (
+                      <div className="w-full h-full bg-gradient-to-br from-purple-100 to-blue-50 flex flex-col items-center justify-center gap-6 group-hover:from-purple-200 group-hover:to-blue-100 transition-colors duration-700">
+                        <div className="relative">
+                          <PlayCircle className="w-24 h-24 text-purple-600 opacity-20 group-hover:opacity-40 transition-opacity duration-700" strokeWidth={1} />
+                          <div className="absolute inset-0 flex items-center justify-center">
+                            <Zap className="w-8 h-8 text-purple-600 animate-pulse" fill="currentColor" />
+                          </div>
+                        </div>
+                        <div className="flex flex-col items-center gap-2">
+                          <span className="text-[10px] font-black uppercase tracking-[0.3em] text-purple-600/40">Visualizing Intelligence</span>
+                          <div className="flex gap-1">
+                            {[1, 2, 3].map(i => (
+                              <div key={i} className="w-1.5 h-1.5 rounded-full bg-purple-600/20" />
+                            ))}
+                          </div>
+                        </div>
+                      </div>
+                    ) : (
+                      <SmartMedia 
+                        src={project.imageUrl} 
+                        alt={project.title}
+                        className="transition-transform duration-1000 group-hover:scale-105"
+                      />
+                    )}
+                  </div>
+                  
+                  {/* View Icon Overlay - Follows mouse with spring physics */}
+                  <AnimatePresence>
+                    {hoveredIndex === index && (
+                      <motion.div
+                        initial={{ scale: 0, opacity: 0, x: mousePos.x - 48, y: mousePos.y - 48 }}
+                        animate={{ 
+                          scale: 1, 
+                          opacity: 1,
+                          x: mousePos.x - 48,
+                          y: mousePos.y - 48,
+                        }}
+                        exit={{ scale: 0, opacity: 0 }}
+                        transition={{ 
+                          type: 'spring', 
+                          damping: 25, 
+                          stiffness: 250, 
+                          mass: 0.5,
+                          opacity: { duration: 0.2 }
+                        }}
+                        className="absolute top-0 left-0 pointer-events-none z-20"
+                      >
+                        <HeartCursor className="w-24 h-24" />
+                      </motion.div>
+                    )}
+                  </AnimatePresence>
+                </div>
+
+                {/* 移动端：文字在下；大屏端：文字在左 (lg:col-span-4) */}
+                <div className="order-2 lg:order-1 lg:col-span-4 flex flex-col justify-between p-6 md:p-12 bg-white">
                   <div className="flex justify-between items-end w-full mb-8 md:mb-12">
                     <span 
                        className="text-[10px] font-black uppercase tracking-[0.2em] opacity-50 text-black mb-[2px]"
@@ -1734,80 +1802,12 @@ const WorkPage = () => {
                       View case study <ArrowRight size={14} />
                     </button>
                   </div>
-              </div>
-
-              {/* Right Image - Flush with borders */}
-              <div 
-                className="lg:col-span-8 relative cursor-none group overflow-hidden lg:border-l border-black/10 h-[400px] lg:h-full"
-                onMouseEnter={() => setHoveredIndex(index)}
-                onMouseLeave={() => setHoveredIndex(null)}
-                onMouseMove={handleMouseMove}
-                onClick={() => {
-                  if (project.externalLink) {
-                    window.open(project.externalLink, '_blank');
-                  } else {
-                    navigate(`/work/${project.id}`);
-                  }
-                }}
-              >
-                <div className="w-full h-full overflow-hidden bg-gray-200">
-                  {project.isPlaceholder ? (
-                    <div className="w-full h-full bg-gradient-to-br from-purple-100 to-blue-50 flex flex-col items-center justify-center gap-6 group-hover:from-purple-200 group-hover:to-blue-100 transition-colors duration-700">
-                      <div className="relative">
-                        <PlayCircle className="w-24 h-24 text-purple-600 opacity-20 group-hover:opacity-40 transition-opacity duration-700" strokeWidth={1} />
-                        <div className="absolute inset-0 flex items-center justify-center">
-                          <Zap className="w-8 h-8 text-purple-600 animate-pulse" fill="currentColor" />
-                        </div>
-                      </div>
-                      <div className="flex flex-col items-center gap-2">
-                        <span className="text-[10px] font-black uppercase tracking-[0.3em] text-purple-600/40">Visualizing Intelligence</span>
-                        <div className="flex gap-1">
-                          {[1, 2, 3].map(i => (
-                            <div key={i} className="w-1.5 h-1.5 rounded-full bg-purple-600/20" />
-                          ))}
-                        </div>
-                      </div>
-                    </div>
-                  ) : (
-                    <SmartMedia 
-                      src={project.imageUrl} 
-                      alt={project.title}
-                      className="transition-transform duration-1000 group-hover:scale-105"
-                    />
-                  )}
                 </div>
-                
-                {/* View Icon Overlay - Follows mouse with spring physics */}
-                <AnimatePresence>
-                  {hoveredIndex === index && (
-                    <motion.div
-                      initial={{ scale: 0, opacity: 0, x: mousePos.x - 48, y: mousePos.y - 48 }}
-                      animate={{ 
-                        scale: 1, 
-                        opacity: 1,
-                        x: mousePos.x - 48,
-                        y: mousePos.y - 48,
-                      }}
-                      exit={{ scale: 0, opacity: 0 }}
-                      transition={{ 
-                        type: 'spring', 
-                        damping: 25, 
-                        stiffness: 250, 
-                        mass: 0.5,
-                        opacity: { duration: 0.2 }
-                      }}
-                      className="absolute top-0 left-0 pointer-events-none z-20"
-                    >
-                      <HeartCursor className="w-24 h-24" />
-                    </motion.div>
-                  )}
-                </AnimatePresence>
               </div>
-            </div>
-          </ScrollReveal>
-        ))}
+            </ScrollReveal>
+          ))}
+        </div>
       </div>
-    </div>
     </PageTransition>
   );
 };
