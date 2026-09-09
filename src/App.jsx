@@ -68,7 +68,7 @@ const projectsData = [
             src: '/lazada-1.jpg',
             region: 'PHL',
             spending: '1632.02USD',
-            strategy: '针对学生群体，通过清新生活化的洗护场景结合 50% 折扣，提升开学季点击率。',
+            strategy: "本图素材面向 Lazada 东南亚市场，采用“精准身份标签 + 真实洗护场景”的策略。视觉上以“STUDENT'S DAILY MUST-HAVES”锁定学生群体，左侧通过清爽洗头实景建立场景共鸣；右侧展示舒肤佳、凡士林等校园刚需平价大牌，叠加 50% OFF 优惠；摒弃大促大字报，旨在以强代入感与精准需求刺激直接下单转化（高CVR）。",
             prompt: '【视觉风格】东南亚电商风格banner设计，转化导向，干净排版，高对比，高点击率，4k，画面左侧一张年轻美丽的东南亚女性美妆广告特写照片。她留着湿漉漉的深色头发，正拿着睫毛膏刷涂抹睫毛，眼神直视镜头。她的皮肤具有自然的亮泽肌理，脸上带有细腻的写实水珠。背景是干净的淡蓝色瓷砖墙。自然电影光效，商业彩妆广告风格，超写实，画面右侧超大白色粗体标题（บิวตี้ดีลดีวันพฤหัส）立体字效果，强视觉冲击，下方卡片式信息区，两个优惠券模块拼接（25% + 20%），简洁优惠券icon辅助，扁平渐变风格。',
             tool: 'AI Tool',
             metrics: '待补充'
@@ -78,7 +78,7 @@ const projectsData = [
             src: '/lazada-2.jpg',
             region: 'PHL',
             spending: '945.04USD',
-            strategy: '8.8 大促主题，采用强对比的红色视觉与霓虹灯带，营造紧迫的购物氛围。',
+            strategy: '本图素材面向 Lazada 东南亚 8.8 大促，采用“极致折扣 + 爆品展台”策略。视觉上以“8.8 DOUBLE DAY”与夸张的“UP TO 70% OFF”大字报锁定视线，结合包邮图标降低门槛；右侧利用爱心展台陈列热门3C标品建立品质信任；配合“SHOP NOW”黑底强对比按钮，意在移动端信息流中快速抓眼，实现最大化点击引流（高CTR）。',
             prompt: '待补充 AI 提示词',
             tool: 'AI Tool',
             metrics: '待补充'
@@ -86,9 +86,9 @@ const projectsData = [
           {
             type: 'banner',
             src: '/lazada-3.jpg',
-            region: '待补充',
+            region: 'PHL',
             spending: '666.28USD',
-            strategy: '运动品类专场，利用动感十足的人物跑姿与城市天际线，传达品牌活力。',
+            strategy: '本图素材面向 Lazada 东南亚市场，采用“品牌 Lifestyle 大片 + 独家背书”的精准收割策略。视觉上以都市奔跑的模特实景展现 adidas 跑鞋，强调运动场景；主打“EXCLUSIVELY ON LAZADA（独家专供）”与“100% 正品保障”，摒弃低价大字报；配合中央“SHOP NOW”按钮，旨在精准触达运动爱好者与品牌用户，以强信任感实现直接下单转化（高CVR）。',
             prompt: '待补充 AI 提示词',
             tool: 'AI Tool',
             metrics: '待补充'
@@ -98,7 +98,7 @@ const projectsData = [
             src: '/lazada-4.jpg',
             region: 'PHL',
             spending: '773.80USD',
-            strategy: '发薪日大促 (Payday Sale)，突出国际大牌折扣，使用金属质感 UI 提升品质感。',
+            strategy: '本图素材面向 Lazada 东南亚发薪日大促，采用“大牌矩阵 + 极致折扣”的引流策略。视觉上右侧以香槟金“UP TO 70% OFF”大字报锁定视线，结合金币与礼盒强化发薪日消费氛围；左侧展台汇集 iPhone、贝德玛、亚瑟士等国际爆品打造大牌质感；配合“SHOP NOW”霓虹高亮按钮，意在信息流中秒抓眼球，实现最大化点击引流（高CTR）。',
             prompt: '待补充 AI 提示词',
             tool: 'AI Tool',
             metrics: '待补充'
@@ -108,7 +108,7 @@ const projectsData = [
             src: '/lazada-5.jpg',
             region: 'PHL',
             spending: '444.32USD',
-            strategy: '发薪日大促 (Payday Sale)，结合品牌吉祥物 IP 与礼盒元素，增加亲和力与互动感。',
+            strategy: '本图素材面向 Lazada 东南亚发薪日大促，采用“IP 礼盒爆发 + 极致1折”的引流策略。视觉上左侧以“UP TO 90% OFF”大字报锁定焦点；右侧以吉祥物 Lazzie 跃出礼盒带动凡士林、iPhone 等跨品类爆品喷发，营造强烈的大促惊喜感；配合“SHOP NOW”强对比按钮，意在信息流中秒抓眼球，实现最大化点击引流（高CTR）。',
             prompt: '待补充 AI 提示词',
             tool: 'AI Tool',
             metrics: '待补充'
@@ -127,7 +127,7 @@ const projectsData = [
             src: '/shopee-1.jpg',
             region: 'PHL',
             spending: '582.55USD',
-            strategy: '2026 Shopee 菲律宾发薪日大促 DSP 素材，采用极简高转化布局，突出 99% OFF 核心利益点，通过 3D 电商视觉提升官方质感。',
+            strategy: '本图素材围绕东南亚Shopee发薪日大促（PAY DAY SALE）展开，主打泛价格敏感人群。策略上采用“单点极致”的大字报视觉，将“UP TO 99% OFF”与本土化“LIBRENG SHIPPING（包邮）”作为核心强诱饵极力放大，配合通识度高的3C爆品做视觉背书，意在移动端信息流中快速抓屏，实现最大化点击引流（高CTR）。',
             prompt: '【视觉风格】2026 Shopee Philippines PayDay Sale DSP信息流高CTR商业广告，参考Shopee官方活动KV，高级Premium 3D电商商业视觉。整体采用Shopee品牌橙（Shopee Orange）与Golden Orange高饱和渐变，搭配少量亮黄色及Shopee Blue形成鲜明视觉层次，整体年轻、热烈、有冲击力，营造强烈的Pay Day购物狂欢氛围。\\n\\n整体设计遵循2026东南亚Shopee DSP高CTR素材趋势，采用极简高转化布局，仅保留3–4个核心视觉元素，大面积留白，让用户在1秒内快速获取利益点。画面采用高级商业布光、柔和体积光、真实镜面高光、细腻阴影及高品质材质表现，整体更具官方活动KV质感。\\n\\n相比普通促销KV，画面加入适量动感元素，如流动光轨、环形发光底座、轻微速度线、漂浮光片及柔和粒子，让画面更有节奏感、更具活力，但整体保持高级、简洁，不显杂乱。\\n\\n字体采用现代超粗无衬线字体，并带有轻微3D厚度与高光描边，整体文字层级清晰，以折扣利益点作为第一视觉。\\n\\nPAYDAY SALE采用白色或浅暖黄色填充，搭配较深的橙红色描边，增加轻微立体阴影及柔和高光，使标题更加精致、有层次，但视觉权重明显低于折扣数字。标题尺寸适中，不作为画面中心，而是作为活动标签放置于折扣信息上方，与整体视觉保持协调。\\n\\n99%采用超大立体数字设计，白色填充搭配橙橘色渐变描边及柔和阴影，占据画面约30%的视觉面积，成为整个画面的第一视觉焦点。\\n\\nShopee Logo必须完全按照参考图片保持一致，不允许修改颜色、比例、字体或任何设计细节。\\n\\n【创意主体】上传的两张参考产品图片中的产品必须同时出现在画面中，两款产品的外观、颜色、比例、材质、品牌标识及所有设计细节必须与参考图片完全一致，不允许修改产品造型或AI自由发挥。\\n\\n两款产品采用高端商业摄影方式展示，可采用一前一后错落悬浮布局，或分别放置于不同高度的3D发光圆形展示台上，形成自然层次感。其中一款产品作为主视觉略大，另一款作为辅助视觉，两款产品都必须完整、清晰展示，不得裁切、遮挡或弱化其中任意一款产品。\\n\\n产品周围加入少量发光光环、流动光轨及轻微速度感元素，增强画面活力，但所有特效均不得遮挡产品主体。\\n\\n画面仅保留以下四个核心元素：Shopee Logo、两款参考产品、超大利益点、超大CTA按钮。不加入金币、优惠券、礼盒、购物袋、大量ICON、复杂装饰或其他商品，保持画面简洁聚焦。不要出现手机屏幕、Shopee App界面、网页UI或任何APP界面元素。\\n\\n【场景描述】背景采用Shopee品牌橙色至金橙色渐变，加入极浅透视网格、柔和光束、轻微体积光以及少量抽象几何光片，营造高级商业空间感。产品底部采用一至两个圆形展示台，增强画面层次，但整体保持简洁，避免背景元素抢夺视觉焦点。整体视觉重心集中于优惠信息、产品及CTA按钮，符合Shopee菲律宾信息流广告风格。\\n\\n【营销文案】PAY DAY SALE, UP TO 99% OFF, FREE SHIPPING. CTA按钮（超大）：SHOP NOW. 版式建议：将 99% 放大为画面最大视觉元素，\"UP TO\" 与 \"OFF\" 作为辅助文字围绕数字排版；FREE SHIPPING 采用Shopee蓝色圆角胶囊标签，放置于折扣信息下方；PAY DAY SALE 位于顶部作为活动主题；SHOP NOW 按钮宽大醒目，采用Shopee蓝底白字，提升点击引导效果。整体画面控制在4个核心信息点内，比参考图更简洁、更符合2026年Shopee菲律宾DSP信息流高CTR素材设计趋势。',
             tool: 'AI Tool',
             metrics: '待补充'
@@ -137,7 +137,7 @@ const projectsData = [
             src: '/shopee-2.jpg',
             region: 'VNM',
             spending: '494.93USD',
-            strategy: '待补充策略思考',
+            strategy: '本图素材聚焦越南 Shopee 8.8 平台级大促，采用“明星背书 + 多重利益”的强引流打法。视觉上突出 8.8 大促 IP 与本土演员 Ngọc Phước 形象建立强信任；结合 1K 盾特惠、50% 折扣及 0 盾包邮等多重组合利益点，摒弃单一产品图，以极高信息密度与红金造势氛围打动泛人群，旨在最大化提升信息流点击率（CTR）并引流向活动落地页。',
             prompt: '待补充 AI 提示词',
             tool: 'AI Tool',
             metrics: '待补充'
@@ -147,7 +147,7 @@ const projectsData = [
             src: '/shopee-3.jpg',
             region: 'BRA',
             spending: '588.50USD',
-            strategy: '待补充策略思考',
+            strategy: '本图素材面向巴西 Shopee 8.8 大促预热期，采用“手机锚点 + 多品类展台”的视觉策略。通过中央手机屏突出 8.8 大促 IP、1800 万雷亚尔券池及 PIX 本土支付优惠，四周环绕全品类爆品吸引泛人群；核心以“QUERO AVISO（我要提醒）”为 CTA，意在信息流中高频曝光并引导预约，提前锁定爆发期流量。',
             prompt: '待补充 AI 提示词',
             tool: 'AI Tool',
             metrics: '待补充'
@@ -157,7 +157,7 @@ const projectsData = [
             src: '/shopee-4.jpg',
             region: '待补充',
             spending: '待补充',
-            strategy: '待补充策略思考',
+            strategy: '本图素材面向越南市场，紧扣足球赛事热点，采用“场景化诱导 + 破屏视觉”策略。通过火焰足球与绿茵场营造狂热观赛氛围；视觉上以“球员飞跃大屏电视”的 3D 效果为核心，组合音响与零食，精准锁定观赛人群需求；配合“MUA NGAY（立即购买）”强 CTA，旨在通过代入感极强的看球体验直接刺激下单转化（高CVR）。',
             prompt: '待补充 AI 提示词',
             tool: 'AI Tool',
             metrics: '待补充'
@@ -167,7 +167,7 @@ const projectsData = [
             src: '/shopee-5.jpg',
             region: 'BRA',
             spending: '736.47USD',
-            strategy: '待补充策略思考',
+            strategy: '本图素材面向巴西 Shopee 日常促销，采用“极致单点大字报”策略。视觉上摒弃具体产品，将“25% OFF”优惠券极致放大占据中心视觉，搭配背景飞舞金币打造高冲击力；结合蓝色飘带突出“现货速达”解决拉美物流痛点；配合“Compre agora”强 CTA，旨在极简信息层级下实现移动端秒级抓眼，最大化点击引流（高CTR）。',
             prompt: '待补充 AI 提示词',
             tool: 'AI Tool',
             metrics: '待补充'
@@ -499,10 +499,8 @@ const LandingPage = ({ onEnter }) => {
     
     // Enter after animation
     setTimeout(() => {
-      // 保持当前路径，不强制跳转到首页，除非就在首页
-      if (window.location.pathname === '/' || window.location.pathname === '/index.html') {
-        navigate('/');
-      }
+      // 无论当前路径是什么，点击进入后都强制跳转到首页
+      navigate('/');
       onEnter();
     }, 800);
   };
@@ -1010,7 +1008,7 @@ const AdMaterialCard = ({ material, onPreview }) => {
         <div className="absolute top-4 right-4 flex flex-col items-end gap-2 z-30">
           {material.spending && (
             <div className="bg-[#0047ff] text-white text-[10px] font-black px-3 py-1.5 rounded-full shadow-lg border border-white/20 uppercase tracking-widest">
-              月日均消耗: {material.spending}
+              月日均消耗 {material.spending}
             </div>
           )}
         </div>
@@ -1018,7 +1016,7 @@ const AdMaterialCard = ({ material, onPreview }) => {
         {/* Region Badge */}
         {material.region && (
           <div className="absolute bottom-4 left-4 bg-black/80 backdrop-blur-md text-white text-[9px] font-black px-2 py-1 rounded-md border border-white/10 shadow-lg uppercase tracking-tighter z-30">
-            地区: {material.region}
+            地区 {material.region}
           </div>
         )}
       </div>
@@ -1051,8 +1049,8 @@ const AdMaterialCard = ({ material, onPreview }) => {
             </div>
           </div>
           
-          <div className={`relative bg-gray-50 rounded-xl p-3 overflow-hidden transition-all duration-500 ${isExpanded ? 'max-h-40' : 'max-h-12'}`}>
-            <p className="text-[11px] font-mono text-black/50 leading-relaxed break-words">
+          <div className={`relative bg-gray-50 rounded-xl p-3 transition-all duration-500 ${isExpanded ? 'max-h-[1000px] overflow-y-auto' : 'max-h-12 overflow-hidden'}`}>
+            <p className="text-[11px] font-mono text-black/50 leading-relaxed break-words whitespace-pre-wrap">
               {material.prompt}
             </p>
             {!isExpanded && (
@@ -1186,7 +1184,7 @@ const HomePage = () => {
                 className="text-base sm:text-xl md:text-2xl lg:text-3xl font-bold leading-tight text-black/80 mb-8 md:mb-12 max-w-[850px]"
                 style={{ fontSize: '15px', textAlign: 'left' }}
               >
-                我曾在 4 家头部企业参加AI相关实习。搭过 Agent、调过 Prompt、跑过 1000+ 条 AI 视频；所在团队的产品冲上过 ProductHunt 日榜 TOP 2；用 Cursor / Claude Code 独立做过AI小程序与可复用 Skill；主导大学生项目为非遗米糕拿过一笔国家级立项基金；还有一支 AI 短片，意外冲进过联通彩铃APP月度订阅榜 TOP 10（真的）。剩下的时间，我在心理学、象棋、陶艺和滑雪里找心流——小小的瞬间，大大的开心。
+                我曾在 4 家头部企业参加AI相关实习。搭过 Agent、调过 Prompt、跑过 1000+ 条 AI 视频；所在团队的产品冲上过 ProductHunt 日榜 TOP 2；用 Cursor / Claude Code 独立做过AI小程序与可复用 Skill；主导大学生项目为非遗米糕拿过一笔国家级立项基金；还有一支 AI 短片，意外冲进过联通彩铃APP月度订阅榜 TOP 10。剩下的时间，我在心理学、象棋、陶艺和滑雪里找心流——小小的瞬间，大大的开心。
               </p>
             <Link 
               to="/about" 
@@ -1287,7 +1285,7 @@ const experiences = [
     skills: ['素材制作', '数据复盘', '创意迭代', 'AI 工具链'],
     description: '服务 10+ 个广告主包括 Lazada/Shopee/Trip/Rostics 等，进行投放素材制作、数据复盘与创意迭代，基于消耗等核心数据指标持续优化素材方向，为广告主提供创意优化建议。',
     highlights: [
-      { label: '素材产出与迭代', content: '基于广告主投放目标，独立完成短视频/图片素材的创意策略、AI 辅助生成与后期制作，累计产出爆款素材 (日均消耗 >400USD) 30+ 条。' },
+      { label: '素材产出与迭代', content: '基于广告主投放目标，独立完成短视频/图片素材的创意策略、AI 辅助生成与后期制作，累计产出爆款素材 (月日均消耗 >400USD) 30+ 条。' },
       { label: '数据驱动优化', content: '每日跟踪在投素材数据 (消耗/CTR/CVR/ROI等)，对素材进行生命周期管理，归因分析并优化迭代，推动客户 Lazada 素材消耗提升 8%，单月爆款素材数量提升 3 倍。' },
       { label: 'AI 生产', content: '基于洞察方向，运用 AI 工具完成从脚本到成片的全流程制作，并沉淀提示词与方法论，实现可复制、易上手。' }
     ],
@@ -1977,10 +1975,10 @@ const ProjectDetailPage = () => {
                   <div className="bg-[#f8f9fa] rounded-[3rem] p-8 md:p-12 border-2 border-black shadow-[8px_8px_0_0_rgba(0,0,0,1)]">
                     <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-8 border-b-2 border-black/10 pb-8 mb-8">
                       <div className="flex items-center gap-6">
-                        {/* Logo Placeholder */}
-                        <div className="w-16 h-16 md:w-20 md:h-20 bg-white rounded-2xl border-2 border-black/5 flex items-center justify-center overflow-hidden shrink-0 shadow-sm">
+                        {/* Logo Container */}
+                        <div className="w-16 h-16 md:w-20 md:h-20 bg-white rounded-2xl border-2 border-black/5 flex items-center justify-center shrink-0 shadow-sm p-2">
                           {campaign.logo ? (
-                            <SmartMedia src={campaign.logo} alt={campaign.client} className="w-full h-full object-contain p-2" />
+                            <img src={campaign.logo} alt={campaign.client} className="max-w-full max-h-full w-auto h-auto object-contain" />
                           ) : (
                             <span className="text-[10px] font-black text-black/20 uppercase tracking-tighter">LOGO</span>
                           )}
