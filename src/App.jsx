@@ -17,11 +17,11 @@ const projectsData = [
     tags: ['Vibe Coding', '小程序', '心理学'],
     showcaseType: 'mockups', 
     mockups: [ 
-      '/aura-1.png',
-      '/aura-2.png',
-      '/aura-3.png',
-      '/aura-4.png',
-      '/aura-5.png'
+      '/aura-1.webp',
+      '/aura-2.webp',
+      '/aura-3.webp',
+      '/aura-4.webp',
+      '/aura-5.webp'
     ],
     approach: '从 0→1 规划心理与晶石疗愈小程序。 针对「五行 / 塔罗」垂直场景构建专属知识库，独立跑通 RAG 链路，解决大模型幻觉痛点；基于 Cursor / Gemini 生成前后端代码，完成腾讯云部署并上线微信小程序平台。',
     desc: "从 0→1 规划心理与晶石疗愈小程序。\n针对「五行 / 塔罗」垂直场景构建专属知识库，独立跑通 RAG 链路，解决大模型幻觉痛点；基于 Cursor / Gemini 生成前后端代码，完成腾讯云部署并上线微信小程序平台", 
@@ -29,9 +29,9 @@ const projectsData = [
        { label: '0→1', sub: '小程序闭环' },
        { label: 'MVP', sub: '极速落地' }
      ],
-    imageUrl: '/aura-main.gif', 
+    imageUrl: '/aura-main.mp4', 
     videoUrl: '', 
-    bgImageUrl: '/forest.gif', 
+    bgImageUrl: '/forest.mp4', 
     detailColor: 'bg-green-600',
     detailImages: [ 
       'https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&q=80&w=1200',
@@ -51,7 +51,7 @@ const projectsData = [
       { label: '爆款产出', sub: '高消耗素材' },
       { label: '数据驱动', sub: 'ROI 提升' }
     ],
-    imageUrl: '/ad-main.gif', 
+    imageUrl: '/ad-main.mp4', 
     detailColor: 'bg-indigo-600',
     showcaseType: 'ad-portfolio',
     campaigns: [
@@ -65,7 +65,7 @@ const projectsData = [
         materials: [
           {
             type: 'banner',
-            src: '/lazada-1.jpg',
+            src: '/lazada-1.webp',
             region: 'PHL',
             spending: '1632.02USD',
             strategy: "本图素材面向 Lazada 东南亚市场，采用“精准身份标签 + 真实洗护场景”的策略。视觉上以“STUDENT'S DAILY MUST-HAVES”锁定学生群体，左侧通过清爽洗头实景建立场景共鸣；右侧展示舒肤佳、凡士林等校园刚需平价大牌，叠加 50% OFF 优惠；摒弃大促大字报，旨在以强代入感与精准需求刺激直接下单转化（高CVR）。",
@@ -75,7 +75,7 @@ const projectsData = [
           },
           {
             type: 'banner',
-            src: '/lazada-2.jpg',
+            src: '/lazada-2.webp',
             region: 'PHL',
             spending: '945.04USD',
             strategy: '本图素材面向 Lazada 东南亚 8.8 大促，采用“极致折扣 + 爆品展台”策略。视觉上以“8.8 DOUBLE DAY”与夸张的“UP TO 70% OFF”大字报锁定视线，结合包邮图标降低门槛；右侧利用爱心展台陈列热门3C标品建立品质信任；配合“SHOP NOW”黑底强对比按钮，意在移动端信息流中快速抓眼，实现最大化点击引流（高CTR）。',
@@ -85,7 +85,7 @@ const projectsData = [
           },
           {
             type: 'banner',
-            src: '/lazada-3.jpg',
+            src: '/lazada-3.webp',
             region: 'PHL',
             spending: '666.28USD',
             strategy: '本图素材面向 Lazada 东南亚市场，采用“品牌 Lifestyle 大片 + 独家背书”的精准收割策略。视觉上以都市奔跑的模特实景展现 adidas 跑鞋，强调运动场景；主打“EXCLUSIVELY ON LAZADA（独家专供）”与“100% 正品保障”，摒弃低价大字报；配合中央“SHOP NOW”按钮，旨在精准触达运动爱好者与品牌用户，以强信任感实现直接下单转化（高CVR）。',
@@ -95,7 +95,7 @@ const projectsData = [
           },
           {
             type: 'banner',
-            src: '/lazada-4.jpg',
+            src: '/lazada-4.webp',
             region: 'PHL',
             spending: '773.80USD',
             strategy: '本图素材面向 Lazada 东南亚发薪日大促，采用“大牌矩阵 + 极致折扣”的引流策略。视觉上右侧以香槟金“UP TO 70% OFF”大字报锁定视线，结合金币与礼盒强化发薪日消费氛围；左侧展台汇集 iPhone、贝德玛、亚瑟士等国际爆品打造大牌质感；配合“SHOP NOW”霓虹高亮按钮，意在信息流中秒抓眼球，实现最大化点击引流（高CTR）。',
@@ -105,7 +105,7 @@ const projectsData = [
           },
           {
             type: 'banner',
-            src: '/lazada-5.jpg',
+            src: '/lazada-5.webp',
             region: 'PHL',
             spending: '444.32USD',
             strategy: '本图素材面向 Lazada 东南亚发薪日大促，采用“IP 礼盒爆发 + 极致1折”的引流策略。视觉上左侧以“UP TO 90% OFF”大字报锁定焦点；右侧以吉祥物 Lazzie 跃出礼盒带动凡士林、iPhone 等跨品类爆品喷发，营造强烈的大促惊喜感；配合“SHOP NOW”强对比按钮，意在信息流中秒抓眼球，实现最大化点击引流（高CTR）。',
@@ -124,7 +124,7 @@ const projectsData = [
         materials: [
           {
             type: 'banner',
-            src: '/shopee-1.jpg',
+            src: '/shopee-1.webp',
             region: 'PHL',
             spending: '582.55USD',
             strategy: '本图素材围绕东南亚Shopee发薪日大促（PAY DAY SALE）展开，主打泛价格敏感人群。策略上采用“单点极致”的大字报视觉，将“UP TO 99% OFF”与本土化“LIBRENG SHIPPING（包邮）”作为核心强诱饵极力放大，配合通识度高的3C爆品做视觉背书，意在移动端信息流中快速抓屏，实现最大化点击引流（高CTR）。',
@@ -134,7 +134,7 @@ const projectsData = [
           },
           {
             type: 'banner',
-            src: '/shopee-2.jpg',
+            src: '/shopee-2.webp',
             region: 'VNM',
             spending: '494.93USD',
             strategy: '本图素材聚焦越南 Shopee 8.8 平台级大促，采用“明星背书 + 多重利益”的强引流打法。视觉上突出 8.8 大促 IP 与本土演员 Ngọc Phước 形象建立强信任；结合 1K 盾特惠、50% 折扣及 0 盾包邮等多重组合利益点，摒弃单一产品图，以极高信息密度与红金造势氛围打动泛人群，旨在最大化提升信息流点击率（CTR）并引流向活动落地页。',
@@ -144,7 +144,7 @@ const projectsData = [
           },
           {
             type: 'banner',
-            src: '/shopee-3.jpg',
+            src: '/shopee-3.webp',
             region: 'BRA',
             spending: '588.50USD',
             strategy: '本图素材面向巴西 Shopee 8.8 大促预热期，采用“手机锚点 + 多品类展台”的视觉策略。通过中央手机屏突出 8.8 大促 IP、1800 万雷亚尔券池及 PIX 本土支付优惠，四周环绕全品类爆品吸引泛人群；核心以“QUERO AVISO（我要提醒）”为 CTA，意在信息流中高频曝光并引导预约，提前锁定爆发期流量。',
@@ -154,7 +154,7 @@ const projectsData = [
           },
           {
             type: 'banner',
-            src: '/shopee-4.jpg',
+            src: '/shopee-4.webp',
             region: '待补充',
             spending: '待补充',
             strategy: '本图素材面向越南市场，紧扣足球赛事热点，采用“场景化诱导 + 破屏视觉”策略。通过火焰足球与绿茵场营造狂热观赛氛围；视觉上以“球员飞跃大屏电视”的 3D 效果为核心，组合音响与零食，精准锁定观赛人群需求；配合“MUA NGAY（立即购买）”强 CTA，旨在通过代入感极强的看球体验直接刺激下单转化（高CVR）。',
@@ -164,7 +164,7 @@ const projectsData = [
           },
           {
             type: 'banner',
-            src: '/shopee-5.jpg',
+            src: '/shopee-5.webp',
             region: 'BRA',
             spending: '736.47USD',
             strategy: '本图素材面向巴西 Shopee 日常促销，采用“极致单点大字报”策略。视觉上摒弃具体产品，将“25% OFF”优惠券极致放大占据中心视觉，搭配背景飞舞金币打造高冲击力；结合蓝色飘带突出“现货速达”解决拉美物流痛点；配合“Compre agora”强 CTA，旨在极简信息层级下实现移动端秒级抓眼，最大化点击引流（高CTR）。',
@@ -213,7 +213,7 @@ const projectsData = [
           },
           {
             type: 'video',
-            src: '/trip-4.qt',
+            src: '/trip-4.mp4',
             region: 'HKG',
             spending: '待补充',
             strategy: '待补充策略思考',
@@ -232,7 +232,7 @@ const projectsData = [
     role: 'Product Designer',
     approach: '',
     desc: '✦ 这是我和 AI 一起玩出来的一小片影像世界。', 
-    imageUrl: '/video-main.gif', 
+    imageUrl: '/video-main.mp4', 
     isPlaceholder: false,
     detailColor: 'bg-purple-600',
     showcaseType: 'video-grid',
@@ -240,34 +240,34 @@ const projectsData = [
       {
         title: 'MV',
         videos: [
-          { id: 'mv-1', title: 'MV Concept', cover: '/video-1.gif', bvid: 'BV1wEdSBSELc' }
+          { id: 'mv-1', title: 'MV Concept', cover: '/video-1.mp4', bvid: 'BV1wEdSBSELc' }
         ]
       },
       {
         title: '品牌创意广告',
         videos: [
-          { id: 'ad-1', title: '宝矿力水特广告片', cover: '/video-2.gif', bvid: 'BV13qdmBfEbV' },
-          { id: 'ad-2', title: '浪琴手表广告片-韦斯安德森风格', cover: '/video-7.gif', bvid: 'BV1DqdmBZEZZ' }
+          { id: 'ad-1', title: '宝矿力水特广告片', cover: '/video-2.mp4', bvid: 'BV13qdmBfEbV' },
+          { id: 'ad-2', title: '浪琴手表广告片-韦斯安德森风格', cover: '/video-7.mp4', bvid: 'BV1DqdmBZEZZ' }
         ]
       },
       {
         title: '故事片',
         videos: [
-          { id: 'story-1', title: '乐高风视频', cover: '/video-3.gif', bvid: 'BV1SzdmB4ERQ' },
-          { id: 'story-2', title: '粘土风视频', cover: '/video-4.gif', bvid: 'BV1DqdmBZEZZ' }
+          { id: 'story-1', title: '乐高风视频', cover: '/video-3.mp4', bvid: 'BV1SzdmB4ERQ' },
+          { id: 'story-2', title: '粘土风视频', cover: '/video-4.mp4', bvid: 'BV1DqdmBZEZZ' }
         ]
       },
       {
         title: '模版',
         videos: [
-          { id: 'temp-1', title: '长视频模版', cover: '/video-5.gif', bvid: 'BV1hqdmBZE11' },
-          { id: 'temp-2', title: '营销 Hook 模版', cover: '/video-6.gif', bvid: 'BV1A7dSBnE4E' }
+          { id: 'temp-1', title: '长视频模版', cover: '/video-5.mp4', bvid: 'BV1hqdmBZE11' },
+          { id: 'temp-2', title: '营销 Hook 模版', cover: '/video-6.mp4', bvid: 'BV1A7dSBnE4E' }
         ]
       }
     ],
     detailImages: [
-      '/video-1.gif',
-      '/video-2.gif'
+      '/video-1.mp4',
+      '/video-2.mp4'
     ]
   },
   { 
@@ -283,7 +283,7 @@ const projectsData = [
       { label: 'MVP', sub: '方案验证' },
       { label: 'Workflow', sub: '抽象建模' }
     ],
-    imageUrl: '/research-main.png', 
+    imageUrl: '/research-main.webp', 
     externalLink: 'https://www.coze.cn/store/agent/7563572605627219977?bot_id=true', 
     detailColor: 'bg-orange-600',
     detailImages: [
@@ -303,7 +303,7 @@ const projectsData = [
       { label: '文案矩阵', sub: '批量产出' },
       { label: '多维适配', sub: '人设/场景' }
     ],
-    imageUrl: '/chatbot-main.gif', 
+    imageUrl: '/chatbot-main.mp4', 
     externalLink: 'https://www.coze.cn/store/agent/7495656188164980755?bot_id=true', 
     detailColor: 'bg-blue-600',
     detailImages: [
@@ -691,11 +691,11 @@ const LoadingSkeleton = () => (
   </div>
 );
 
-// 智能媒体组件：支持视频首帧自动捕获、底图回退以及平滑切换
+// 智能媒体组件：视频底图回退以及平滑切换
 const SmartMedia = ({ src, alt, className, containerClassName, style, ...props }) => {
   const [isLoaded, setIsLoaded] = useState(false);
   const [hasError, setHasError] = useState(false);
-  const [autoPoster, setAutoPoster] = useState(null);
+  const [posterFailed, setPosterFailed] = useState(false);
   const videoRef = useRef(null);
   
   // 安全的视频检测逻辑
@@ -707,41 +707,10 @@ const SmartMedia = ({ src, alt, className, containerClassName, style, ...props }
     src.toLowerCase().endsWith('.ogg')
   );
 
-  // 安全的底图路径逻辑
-  const posterSrc = (typeof src === 'string' && src.includes('.')) 
+  // 视频底图：与视频同名的 xxx-poster.jpg
+  const posterSrc = isVideo && !posterFailed
     ? src.substring(0, src.lastIndexOf('.')) + '-poster.jpg' 
     : null;
-
-  // 视频首帧自动捕获逻辑 (Auto-Poster)
-  useEffect(() => {
-    if (isVideo && src) {
-      const video = document.createElement('video');
-      video.src = src;
-      video.crossOrigin = 'anonymous';
-      video.currentTime = 0.1;
-      video.muted = true;
-      
-      video.onloadeddata = () => {
-        if (video.videoWidth > 0 && video.videoHeight > 0) {
-          const canvas = document.createElement('canvas');
-          canvas.width = video.videoWidth;
-          canvas.height = video.videoHeight;
-          const ctx = canvas.getContext('2d');
-          try {
-            ctx.drawImage(video, 0, 0, canvas.width, canvas.height);
-            const dataUrl = canvas.toDataURL('image/jpeg', 0.7);
-            setAutoPoster(dataUrl);
-          } catch (e) {
-            console.warn('Failed to capture frame:', e);
-          }
-        }
-      };
-      
-      video.onerror = () => {
-        console.warn('Auto-poster video load failed:', src);
-      };
-    }
-  }, [src, isVideo]);
 
   useEffect(() => {
     if (isVideo && videoRef.current) {
@@ -766,18 +735,16 @@ const SmartMedia = ({ src, alt, className, containerClassName, style, ...props }
       style={style}
     >
       {/* 1. 骨架屏 - 仅在完全没有画面时显示 */}
-      {!isLoaded && !autoPoster && !hasError && <LoadingSkeleton />}
+      {!isLoaded && !posterSrc && !hasError && <LoadingSkeleton />}
 
-      {/* 2. 背景占位：手动准备的底图 或 自动捕获的首帧 */}
-      {(posterSrc || autoPoster) && !isLoaded && (
+      {/* 2. 背景占位：视频底图 */}
+      {posterSrc && !isLoaded && (
         <img
-          src={posterSrc || autoPoster}
+          src={posterSrc}
           alt=""
+          decoding="async"
           className="absolute inset-0 w-full h-full object-cover z-0"
-          onError={(e) => {
-            if (autoPoster) e.target.src = autoPoster;
-            else e.target.style.display = 'none';
-          }}
+          onError={() => setPosterFailed(true)}
         />
       )}
 
@@ -796,6 +763,7 @@ const SmartMedia = ({ src, alt, className, containerClassName, style, ...props }
           muted
           loop
           playsInline
+          preload="none"
           src={src}
           {...props}
         />
@@ -803,6 +771,8 @@ const SmartMedia = ({ src, alt, className, containerClassName, style, ...props }
         <img
           src={src}
           alt={alt}
+          loading="lazy"
+          decoding="async"
           onLoad={() => setIsLoaded(true)}
           onError={() => setHasError(true)}
           className={`relative z-10 w-full h-full object-cover block transition-opacity duration-700 ${isLoaded ? 'opacity-100' : 'opacity-0'} ${className || ''}`}
@@ -1378,7 +1348,7 @@ const AboutPage = () => {
         <div className="h-[60vh] flex flex-col justify-end px-4 md:px-12 pb-2 relative bg-white overflow-hidden">
           <div className="absolute bottom-2 right-4 md:right-12 w-40 h-56 md:w-64 md:h-84 overflow-hidden z-10 bg-gray-100 flex items-center justify-center border border-black/5">
              <SmartMedia 
-               src="/about-me.png"
+               src="/about-me.webp"
                alt="Zoe Zhou" 
                className="object-top"
              />
@@ -2124,48 +2094,15 @@ const ProjectDetailPage = () => {
 
 const InspoLoop = () => {
   const images = [
-    { base: '/inspo-1', id: 'Dreamy' },
-    { base: '/inspo-2', id: 'Tech' },
-    { base: '/inspo-3', id: 'Fresh' },
-    { base: '/inspo-4', id: 'Digital' },
-    { base: '/inspo-5', id: 'Vibrant' },
-    { base: '/inspo-6', id: 'Future' },
+    { src: '/inspo-1.mp4', id: 'Dreamy' },
+    { src: '/video-5.mp4', id: 'Tech' },
+    { src: '/video-3.mp4', id: 'Fresh' },
+    { src: '/video-1.mp4', id: 'Digital' },
+    { src: '/inspo-5.webp', id: 'Vibrant' },
+    { src: '/video-4.mp4', id: 'Future' },
   ];
 
   const loopImages = [...images, ...images];
-
-  // 内部组件：自动尝试不同后缀名
-  const AdaptiveImage = ({ base, alt, className }) => {
-    const extensions = ['.webp', '.gif', '.jpg', '.png', '.jpeg'];
-    const [extIndex, setExtIndex] = useState(0);
-    const [isLoaded, setIsLoaded] = useState(false);
-    const [hasError, setHasError] = useState(false);
-
-    return (
-      <div className={`relative w-full h-full overflow-hidden bg-gray-100 ${className}`}>
-        {!isLoaded && !hasError && <LoadingSkeleton />}
-        {hasError && (
-          <div className="absolute inset-0 bg-gray-50 flex flex-col items-center justify-center text-gray-300 gap-2">
-            <Zap size={20} />
-            <span className="text-[9px] font-black uppercase tracking-widest">Media Error</span>
-          </div>
-        )}
-        <img 
-          src={`${base}${extensions[extIndex]}`}
-          alt={alt}
-          className={`w-full h-full object-cover transition-opacity duration-700 ${isLoaded ? 'opacity-100' : 'opacity-0'}`}
-          onLoad={() => setIsLoaded(true)}
-          onError={() => {
-            if (extIndex < extensions.length - 1) {
-              setExtIndex(extIndex + 1);
-            } else {
-              setHasError(true);
-            }
-          }}
-        />
-      </div>
-    );
-  };
 
   return (
     <section className="pt-12 pb-24 bg-[#e6f0ff] overflow-hidden border-y-[0px] border-solid border-black">
@@ -2190,10 +2127,10 @@ const InspoLoop = () => {
               key={i}
               className="w-64 md:w-80 aspect-[4/3] rounded-lg md:rounded-2xl overflow-hidden relative group shrink-0"
             >
-              <AdaptiveImage 
-                base={img.base} 
+              <SmartMedia 
+                src={img.src} 
                 alt={img.id}
-                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                className="transition-transform duration-500 group-hover:scale-110"
               />
             </div>
           ))}
